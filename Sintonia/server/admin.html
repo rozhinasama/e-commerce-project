@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="مدیریت سینتونیا">مدیریت سینتونیا</title>
+  <script src="/localization.js"></script>
+  <script src="/appearance.js"></script>
+  <link rel="stylesheet" href="/admin.css">
+  <script defer src="/admin.js"></script>
+</head>
+<body>
+  <header>
+    <div class="wrap topbar">
+      <a class="brand" href="/" lang="en" dir="ltr">sintonia<span>.</span></a>
+      <a class="button secondary" href="/" data-i18n="بازگشت به سایت">بازگشت به سایت</a>
+      <button id="language-toggle" class="secondary language-toggle" type="button" lang="en" aria-label="Switch to English">EN</button>
+      <button id="theme-toggle" class="theme-toggle secondary" type="button" aria-label="تغییر حالت روز و شب" data-i18n-aria-label="تغییر حالت روز و شب"></button>
+      <button id="sign-out" class="secondary" type="button" hidden data-i18n="خروج">خروج</button>
+    </div>
+  </header>
+  <main class="wrap">
+    <h1 data-i18n="مدیریت سینتونیا">مدیریت سینتونیا</h1>
+    <p id="status" role="status"></p>
+    <form id="sign-in" class="panel fields" hidden>
+      <h2 data-i18n="ورود مدیر">ورود مدیر</h2>
+      <label><span data-i18n="شناسهٔ کاربری">شناسهٔ کاربری</span> <input name="alias" dir="auto" required maxlength="80" autocomplete="username"></label>
+      <label><span data-i18n="گذرواژه">گذرواژه</span> <input name="password" dir="ltr" type="password" required maxlength="128" autocomplete="current-password"></label>
+      <div><button type="submit" data-i18n="ورود">ورود</button></div>
+    </form>
+    <section id="dashboard" hidden>
+      <dl class="stats" id="stats"></dl>
+      <section class="panel">
+        <div class="toolbar">
+          <h2 data-i18n="حساب‌ها">حساب‌ها</h2>
+          <label><span data-i18n="جست‌وجوی حساب">جست‌وجوی حساب</span> <input id="search" type="search" placeholder="نام یا شناسه" data-i18n-placeholder="نام یا شناسه"></label>
+          <button id="reload" class="secondary" type="button" data-i18n="تازه‌سازی">تازه‌سازی</button>
+        </div>
+        <div class="table-wrap" tabindex="0" aria-label="جدول حساب‌ها" data-i18n-aria-label="جدول حساب‌ها">
+          <table>
+            <thead><tr><th scope="col" data-i18n="حساب">حساب</th><th scope="col" data-i18n="وضعیت">وضعیت</th><th scope="col" data-i18n="پروژه‌ها">پروژه‌ها</th><th scope="col" data-i18n="عضویت">عضویت</th><th scope="col" data-i18n="اقدام">اقدام</th></tr></thead>
+            <tbody id="users"></tbody>
+          </table>
+        </div>
+      </section>
+    </section>
+  </main>
+</body>
+</html>

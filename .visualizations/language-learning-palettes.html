@@ -1,0 +1,78 @@
+<div id="language-palettes" dir="rtl" lang="fa" aria-label="چهار پالت رنگی برای سایت یادگیری زبان">
+  <section>
+    <h3>نیلی و سبز</h3>
+    <p>صمیمی و مدرن، مناسب یادگیری روزمره</p>
+    <ul>
+      <li><span style="--swatch:#4F46E5"></span>دکمه اصلی <bdi>#4F46E5</bdi></li>
+      <li><span style="--swatch:#16A34A"></span>تأکیدی <bdi>#16A34A</bdi></li>
+      <li><span style="--swatch:#EEF2FF"></span>پس‌زمینه <bdi>#EEF2FF</bdi></li>
+      <li><span style="--swatch:#312E81"></span>متن <bdi>#312E81</bdi></li>
+    </ul>
+  </section>
+  <section>
+    <h3>فیروزه‌ای و کهربایی</h3>
+    <p>آرام و متمرکز، مناسب تمرین روزانه و مرور واژگان</p>
+    <ul>
+      <li><span style="--swatch:#0F766E"></span>دکمه اصلی <bdi>#0F766E</bdi></li>
+      <li><span style="--swatch:#F59E0B"></span>تأکیدی <bdi>#F59E0B</bdi></li>
+      <li><span style="--swatch:#F0FDFA"></span>پس‌زمینه <bdi>#F0FDFA</bdi></li>
+      <li><span style="--swatch:#134E4A"></span>متن <bdi>#134E4A</bdi></li>
+    </ul>
+  </section>
+  <section>
+    <h3>آبی و صورتی</h3>
+    <p>پرانرژی، مناسب بازی، چالش و زبان‌آموزان کم‌سن</p>
+    <ul>
+      <li><span style="--swatch:#2563EB"></span>دکمه اصلی <bdi>#2563EB</bdi></li>
+      <li><span style="--swatch:#EC4899"></span>تأکیدی <bdi>#EC4899</bdi></li>
+      <li><span style="--swatch:#EFF6FF"></span>پس‌زمینه <bdi>#EFF6FF</bdi></li>
+      <li><span style="--swatch:#0F172A"></span>متن <bdi>#0F172A</bdi></li>
+    </ul>
+  </section>
+  <section>
+    <h3>آجری و عسلی</h3>
+    <p>گرم و کتاب‌محور، مناسب درس‌های داستانی و آموزش فرهنگی</p>
+    <ul>
+      <li><span style="--swatch:#9A3412"></span>دکمه اصلی <bdi>#9A3412</bdi></li>
+      <li><span style="--swatch:#D97706"></span>تأکیدی <bdi>#D97706</bdi></li>
+      <li><span style="--swatch:#FFFBEB"></span>پس‌زمینه <bdi>#FFFBEB</bdi></li>
+      <li><span style="--swatch:#292524"></span>متن <bdi>#292524</bdi></li>
+    </ul>
+  </section>
+</div>
+<style>
+  #language-palettes {
+    display: grid;
+    gap: calc(var(--font-size-base, 14px) * 1.15);
+  }
+  #language-palettes p {
+    color: var(--muted-foreground);
+    margin-block: calc(var(--font-size-base, 14px) * .25) calc(var(--font-size-base, 14px) * .55);
+  }
+  #language-palettes ul {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 6px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  #language-palettes li {
+    display: grid;
+    gap: 3px;
+  }
+  #language-palettes li span {
+    display: block;
+    height: 27px;
+    background: var(--swatch);
+    box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--foreground) 12%, transparent);
+    border-radius: 4px;
+  }
+  #language-palettes bdi {
+    font-family: ui-monospace, monospace;
+    text-align: right;
+  }
+  @media (max-width: 360px) {
+    #language-palettes ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+</style>
